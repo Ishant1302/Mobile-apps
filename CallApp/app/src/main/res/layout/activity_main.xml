@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="#121212"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Number Display -->
+    <EditText
+        android:id="@+id/number"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#ffffff"
+        android:textSize="26sp"
+        android:hint="Enter number"
+        android:textColorHint="#aaaaaa"
+        android:background="#1e1e1e"
+        android:padding="15dp"
+        android:layout_margin="15dp"
+        android:gravity="center"
+        android:focusable="false"/>
+
+    <!-- Keypad -->
+    <GridLayout
+        android:columnCount="3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp">
+
+        <Button android:text="1" android:onClick="onKeyClick"
+            android:layout_width="0dp" android:layout_height="80dp"
+            android:layout_columnWeight="1" android:layout_margin="6dp"/>
+
+        <Button android:text="2" android:onClick="onKeyClick"
+            android:layout_width="0dp" android:layout_height="80dp"
+            android:layout_columnWeight="1" android:layout_margin="6dp"/>
+
+        <Button android:text="3" android:onClick="onKeyClick"
+            android:layout_width="0dp" android:layout_height="80dp"
+            android:layout_columnWeight="1" android:layout_margin="6dp"/>
+
+        <Button android:text="4" android:onClick="onKeyClick"
+            android:layout_width="0dp" android:layout_height="80dp"
+            android:layout_columnWeight="1" android:layout_margin="6dp"/>
+
+        <Button android:text="5" android:onClick="onKeyClick"
+            android:layout_width="0dp" android:layout_height="80dp"
+            android:layout_columnWeight="1" android:layout_margin="6dp"/>
+
+        <Button android:text="6" android:onClick="onKeyClick"
+            android:layout_width="0dp" android:layout_height="80dp"
+            android:layout_columnWeight="1" android:layout_margin="6dp"/>
+
+        <Button android:text="7" android:onClick="onKeyClick"
+            android:layout_width="0dp" android:layout_height="80dp"
+            android:layout_columnWeight="1" android:layout_margin="6dp"/>
+
+        <Button android:text="8" android:onClick="onKeyClick"
+            android:layout_width="0dp" android:layout_height="80dp"
+            android:layout_columnWeight="1" android:layout_margin="6dp"/>
+
+        <Button android:text="9" android:onClick="onKeyClick"
+            android:layout_width="0dp" android:layout_height="80dp"
+            android:layout_columnWeight="1" android:layout_margin="6dp"/>
+
+        <Button android:text="*" android:onClick="onKeyClick"
+            android:layout_width="0dp" android:layout_height="80dp"
+            android:layout_columnWeight="1" android:layout_margin="6dp"/>
+
+        <Button android:text="0" android:onClick="onKeyClick"
+            android:layout_width="0dp" android:layout_height="80dp"
+            android:layout_columnWeight="1" android:layout_margin="6dp"/>
+
+        <Button android:text="#" android:onClick="onKeyClick"
+            android:layout_width="0dp" android:layout_height="80dp"
+            android:layout_columnWeight="1" android:layout_margin="6dp"/>
+
+    </GridLayout>
+
+    <!-- Bottom Buttons -->
+    <LinearLayout
+        android:gravity="center"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Button
+            android:id="@+id/deleteBtn"
+            android:text="Delete"
+            android:background="#ff5252"
+            android:textColor="#ffffff"
+            android:layout_width="wrap_content"
+            android:layout_height="60dp"
+            android:padding="10dp"/>
+
+        <Button
+            android:id="@+id/callBtn"
+            android:text="Call"
+            android:background="#00c853"
+            android:textColor="#ffffff"
+            android:layout_width="wrap_content"
+            android:layout_height="60dp"
+            android:layout_marginStart="20dp"
+            android:padding="10dp"/>
+    </LinearLayout>
+
+</LinearLayout>
